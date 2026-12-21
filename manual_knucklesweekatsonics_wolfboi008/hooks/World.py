@@ -58,7 +58,7 @@ def before_create_regions(world: World, multiworld: MultiWorld, player: int):
     # If Custom Night Challenges are enabled and Encore Mode is disabled, force Encore Mode to be enabled.
     if world.options.custom_night_challenges.value == True and world.options.encore_mode.value == False:
         world.options.encore_mode.value = True
-        print(f"CAUTION: {world.player_name} has the Custom Night Challenges Option enabled, but it requires Encore Mode, and Encore Mode has been disabled. Enabling to make sure that their Goal is accessible...")
+        print(f"CAUTION: {world.player_name} has the Custom Night Challenges Option enabled, but it requires Encore Mode, and Encore Mode has been disabled. Enabling to make sure that all Custom Night Challenges are reachable...")
     # Check what Rank Checks is set to, and disable any Categories for Ranks above what the Option was set to.
     if world.options.rank_checks.value == 0:
         world.options.d_ranks.value = False
