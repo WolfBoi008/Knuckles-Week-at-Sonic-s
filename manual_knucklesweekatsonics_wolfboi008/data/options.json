@@ -7,7 +7,7 @@
                 "Using 'goal' as the name of an option let you override some of the generated goal parameters"
             ],
             "display_name": "The End Objective",
-            "description": "Select your victory condition.\nGolden Showdown: Defeat '15 Golden Sonic at the end of Saturday's shift.\nGolden Encore: Same as Golden Showdown, but completed on Encore Mode.\nGolden Hour: Beat the game's normal max mode, Golden Hour.\nSuper Sonic Showdown: Beat the game's true max mode, Super Sonic Showdown (aka Golden Hour with Encore Mode enabled). GOOD LUCK.",
+            "description": "Select your victory condition.\nGolden Showdown: Defeat '15 Golden Sonic at the end of Saturday's shift.\nGolden Encore: Same as Golden Showdown, but completed on Encore Mode.\nGolden Hour: Beat the game's normal max mode, Golden Hour.\nSuper Sonic Showdown: Beat the game's TRUE max mode, Super Sonic Showdown (aka Golden Hour with Encore Mode enabled). GOOD LUCK.",
             "hidden": false
         },
         "death_link": {
@@ -77,13 +77,56 @@
             "default": true
         },
 
+        "encore_mode": {
+            "type": "Toggle",
+            "description": [
+                "Toggle Checks for surviving the Story Mode nights in Encore Mode.",
+                "Also adds an Encore Mode Unlock Item to the item pool.",
+                "REMINDER: Some Options in the YAML can override this Option and force it on if needed.",
+                "The priority list from top to bottom is: Goal > Custom Night Challenges > this Option.",
+                "For example, if your Goal is Golden Hour and you have Custom Night Challenges on, but you disable this Option, Encore Mode will still be enabled as it is required for some of the Custom Night Challenges.",
+                "(6 Checks)"
+            ],
+            "default": true
+        },
+
         "jumpscaresanity": {
+            "type": "Toggle",
             "description": [
                 "Toggle Checks for being jumpscared by (almost) every Clone.",
                 "(7 Checks)"
             ],
-            "type": "Toggle",
             "default": false
+        },
+
+        "custom_night_challenges": {
+            "type": "Toggle",
+            "description": [
+                "Toggle Checks for completing the various Custom Night Challenges.",
+                "(8 Checks)"
+            ],
+            "default": false
+        },
+
+        "rank_checks": {
+            "type": "Choice",
+            "description": [
+                "Allow obtaining Ranks as Checks. Select the highest Rank that you want to be Checks.",
+                "If you obtain a Rank higher than one for a Check, you can still send it.",
+                "For example, getting an A Rank would allow you to send Checks for Ranks D, C, B, and A, but not S, assuming every Rank is enabled.",
+                "REMINDER: S Ranks can only be obtained in Encore Mode, so if Encore Mode is disabled, S Ranks will also be forcefully disabled.",
+                "(30 Checks, 6 Checks per Tier)"
+            ],
+            "values": {
+                "disabled": 0,
+                "d": 1,
+                "c": 2,
+                "b": 3,
+                "a": 4,
+                "s": 5
+             },
+            "default": 0,
+            "allow_custom_value": false
         }
     }
 

@@ -5,7 +5,7 @@
       "name": "Survive Monday",
       "region": "Story Mode",
       "category": [
-        "Nights"
+        "Monday"
       ],
       "requires": []
     },
@@ -13,7 +13,7 @@
       "name": "Survive Tuesday",
       "region": "Story Mode",
       "category": [
-        "Nights"
+        "Tuesday"
       ],
       "requires": "|Progressive Night:1|"
     },
@@ -21,7 +21,7 @@
       "name": "Survive Wednesday",
       "region": "Story Mode",
       "category": [
-        "Nights"
+        "Wednesday"
       ],
       "requires": "|Progressive Night:2|"
     },
@@ -29,7 +29,7 @@
       "name": "Survive Thursday",
       "region": "Story Mode",
       "category": [
-        "Nights"
+        "Thursday"
       ],
       "requires": "|Progressive Night:3|"
     },
@@ -37,7 +37,7 @@
       "name": "Survive Friday",
       "region": "Story Mode",
       "category": [
-        "Nights"
+        "Friday"
       ],
       "requires": "|Progressive Night:4|"
     },
@@ -45,7 +45,7 @@
       "name": "Survive Saturday",
       "region": "Story Mode",
       "category": [
-        "Nights"
+        "Saturday"
       ],
       "requires": "|Progressive Night:5|"
     },
@@ -59,8 +59,62 @@
       "victory": true
     },
     {
+      "name": "Survive Monday's Encore",
+      "region": "Encore Mode",
+      "category": [
+        "Monday",
+        "Encore Mode"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Survive Tuesday's Encore",
+      "region": "Encore Mode",
+      "category": [
+        "Tuesday",
+        "Encore Mode"
+      ],
+      "requires": "|Progressive Night:1|"
+    },
+    {
+      "name": "Survive Wednesday's Encore",
+      "region": "Encore Mode",
+      "category": [
+        "Wednesday",
+        "Encore Mode"
+      ],
+      "requires": "|Progressive Night:2|"
+    },
+    {
+      "name": "Survive Thursday's Encore",
+      "region": "Encore Mode",
+      "category": [
+        "Thursday",
+        "Encore Mode"
+      ],
+      "requires": "|Progressive Night:3|"
+    },
+    {
+      "name": "Survive Friday's Encore",
+      "region": "Encore Mode",
+      "category": [
+        "Friday",
+        "Encore Mode"
+      ],
+      "requires": "|Progressive Night:4|"
+    },
+    {
+      "name": "Survive Saturday's Encore",
+      "region": "Encore Mode",
+      "category": [
+        "Saturday",
+        "Encore Mode"
+      ],
+      "requires": "|Progressive Night:5|"
+    },
+    {
       "name": "Golden Encore",
-      "region": "Story Mode",
+      "region": "Encore Mode",
       "category": [
         "Goal"
       ],
@@ -140,6 +194,70 @@
       "requires": "|Daisy|"
     },
     {
+      "name": "Sonic Adventure",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Sonic| AND |Mario| AND |Yoshi| AND |Tails| AND |'15 Golden Sonic|"
+    },
+    {
+      "name": "Nintendo",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Mario| AND |Yoshi| AND |Tails| AND |'15 Golden Sonic|"
+    },
+    {
+      "name": "SEGA",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Sonic| AND |Tails| AND |'15 Golden Sonic| AND |Encore Mode Unlock|"
+    },
+    {
+      "name": "Encore!",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Sonic| AND |Mario| AND |Yoshi| AND |Tails| AND |Encore Mode Unlock|"
+    },
+    {
+      "name": "Power Struggles",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Sonic| AND |Mario| AND |Yoshi| AND |Tails| AND |Mighty|"
+    },
+    {
+      "name": "Flash Photography",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Sonic| AND |Mario| AND |Yoshi| AND |Tails| AND |'15 Golden Sonic| AND |Blaze|"
+    },
+    {
+      "name": "Smackdown",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Sonic| AND |Mario| AND |Tails| AND |'15 Golden Sonic| AND |Toad|"
+    },
+    {
+      "name": "Open-and-Closed",
+      "region": "Custom Night",
+      "category": [
+        "Custom Night Challenges"
+      ],
+      "requires": "|Sonic| AND |Mario| AND |Yoshi| AND |Tails| AND |'15 Golden Sonic| AND |Daisy|"
+    },
+    {
       "name": "Golden Hour",
       "region": "Custom Night",
       "category": [
@@ -212,6 +330,276 @@
         "Jumpscaresanity"
       ],
       "requires": "|Daisy|"
+    },
+    {
+      "name": "Monday - D Rank",
+      "region": "Story Mode",
+      "category": [
+        "Monday",
+        "D Ranks"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Monday - C Rank",
+      "region": "Story Mode",
+      "category": [
+        "Monday",
+        "C Ranks"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Monday - B Rank",
+      "region": "Story Mode",
+      "category": [
+        "Monday",
+        "B Ranks"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Monday - A Rank",
+      "region": "Story Mode",
+      "category": [
+        "Monday",
+        "A Ranks"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Monday - S Rank",
+      "region": "Encore Mode",
+      "category": [
+        "Monday",
+        "S Ranks"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Tuesday - D Rank",
+      "region": "Story Mode",
+      "category": [
+        "Tuesday",
+        "D Ranks"
+      ],
+      "requires": "|Progressive Night:1|"
+    },
+    {
+      "name": "Tuesday - C Rank",
+      "region": "Story Mode",
+      "category": [
+        "Tuesday",
+        "C Ranks"
+      ],
+      "requires": "|Progressive Night:1|"
+    },
+    {
+      "name": "Tuesday - B Rank",
+      "region": "Story Mode",
+      "category": [
+        "Tuesday",
+        "B Ranks"
+      ],
+      "requires": "|Progressive Night:1|"
+    },
+    {
+      "name": "Tuesday - A Rank",
+      "region": "Story Mode",
+      "category": [
+        "Tuesday",
+        "A Ranks"
+      ],
+      "requires": "|Progressive Night:1|"
+    },
+    {
+      "name": "Tuesday - S Rank",
+      "region": "Encore Mode",
+      "category": [
+        "Tuesday",
+        "S Ranks"
+      ],
+      "requires": "|Progressive Night:1|"
+    },
+    {
+      "name": "Wednesday - D Rank",
+      "region": "Story Mode",
+      "category": [
+        "Wednesday",
+        "D Ranks"
+      ],
+      "requires": "|Progressive Night:2|"
+    },
+    {
+      "name": "Wednesday - C Rank",
+      "region": "Story Mode",
+      "category": [
+        "Wednesday",
+        "C Ranks"
+      ],
+      "requires": "|Progressive Night:2|"
+    },
+    {
+      "name": "Wednesday - B Rank",
+      "region": "Story Mode",
+      "category": [
+        "Wednesday",
+        "B Ranks"
+      ],
+      "requires": "|Progressive Night:2|"
+    },
+    {
+      "name": "Wednesday - A Rank",
+      "region": "Story Mode",
+      "category": [
+        "Wednesday",
+        "A Ranks"
+      ],
+      "requires": "|Progressive Night:2|"
+    },
+    {
+      "name": "Wednesday - S Rank",
+      "region": "Encore Mode",
+      "category": [
+        "Wednesday",
+        "S Ranks"
+      ],
+      "requires": "|Progressive Night:2|"
+    },
+    {
+      "name": "Thursday - D Rank",
+      "region": "Story Mode",
+      "category": [
+        "Thursday",
+        "D Ranks"
+      ],
+      "requires": "|Progressive Night:3|"
+    },
+    {
+      "name": "Thursday - C Rank",
+      "region": "Story Mode",
+      "category": [
+        "Thursday",
+        "C Ranks"
+      ],
+      "requires": "|Progressive Night:3|"
+    },
+    {
+      "name": "Thursday - B Rank",
+      "region": "Story Mode",
+      "category": [
+        "Thursday",
+        "B Ranks"
+      ],
+      "requires": "|Progressive Night:3|"
+    },
+    {
+      "name": "Thursday - A Rank",
+      "region": "Story Mode",
+      "category": [
+        "Thursday",
+        "A Ranks"
+      ],
+      "requires": "|Progressive Night:3|"
+    },
+    {
+      "name": "Thursday - S Rank",
+      "region": "Encore Mode",
+      "category": [
+        "Thursday",
+        "S Ranks"
+      ],
+      "requires": "|Progressive Night:3|"
+    },
+    {
+      "name": "Friday - D Rank",
+      "region": "Story Mode",
+      "category": [
+        "Friday",
+        "D Ranks"
+      ],
+      "requires": "|Progressive Night:4|"
+    },
+    {
+      "name": "Friday - C Rank",
+      "region": "Story Mode",
+      "category": [
+        "Friday",
+        "C Ranks"
+      ],
+      "requires": "|Progressive Night:4|"
+    },
+    {
+      "name": "Friday - B Rank",
+      "region": "Story Mode",
+      "category": [
+        "Friday",
+        "B Ranks"
+      ],
+      "requires": "|Progressive Night:4|"
+    },
+    {
+      "name": "Friday - A Rank",
+      "region": "Story Mode",
+      "category": [
+        "Friday",
+        "A Ranks"
+      ],
+      "requires": "|Progressive Night:4|"
+    },
+    {
+      "name": "Friday - S Rank",
+      "region": "Encore Mode",
+      "category": [
+        "Friday",
+        "S Ranks"
+      ],
+      "requires": "|Progressive Night:4|"
+    },
+    {
+      "name": "Saturday - D Rank",
+      "region": "Story Mode",
+      "category": [
+        "Saturday",
+        "D Ranks"
+      ],
+      "requires": "|Progressive Night:5|"
+    },
+    {
+      "name": "Saturday - C Rank",
+      "region": "Story Mode",
+      "category": [
+        "Saturday",
+        "C Ranks"
+      ],
+      "requires": "|Progressive Night:5|"
+    },
+    {
+      "name": "Saturday - B Rank",
+      "region": "Story Mode",
+      "category": [
+        "Saturday",
+        "B Ranks"
+      ],
+      "requires": "|Progressive Night:5|"
+    },
+    {
+      "name": "Saturday - A Rank",
+      "region": "Story Mode",
+      "category": [
+        "Saturday",
+        "A Ranks"
+      ],
+      "requires": "|Progressive Night:5|"
+    },
+    {
+      "name": "Saturday - S Rank",
+      "region": "Encore Mode",
+      "category": [
+        "Saturday",
+        "S Ranks"
+      ],
+      "requires": "|Progressive Night:5|"
     }
   ]
 }

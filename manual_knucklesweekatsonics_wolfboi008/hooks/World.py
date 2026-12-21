@@ -35,7 +35,8 @@ import logging
 # Use this function to change the valid filler items to be created to replace item links or starting items.
 # Default value is the `filler_item_name` from game.json
 def hook_get_filler_item_name(world: World, multiworld: MultiWorld, player: int) -> str | bool:
-    return False
+    filler_items = ["Rings", "Apple", "Bootleg Metal Sonic Plush"]
+    return world.random.choice(filler_items)
 
 def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> None:
     """
@@ -46,7 +47,43 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
+    # If Goal is set to Golden Encore, force Encore Mode to be enabled.
+    if world.options.goal.value == 1 and world.options.encore_mode.value == False:
+        world.options.encore_mode.value = True
+        print(f"CAUTION: {world.player_name}'s Goal requires Encore Mode, but Encore Mode has been disabled. Enabling to make sure that their Goal is accessible...")
+    # If Goal is set to Super Sonic Showdown, force Encore Mode to be enabled.
+    if world.options.goal.value == 3 and world.options.encore_mode.value == False:
+        world.options.encore_mode.value = True
+        print(f"CAUTION: {world.player_name}'s Goal requires Encore Mode, but Encore Mode has been disabled. Enabling to make sure that their Goal is accessible...")
+    # If Custom Night Challenges are enabled, force Encore Mode to be enabled.
+    if world.options.custom_night_challenges.value == True:
+        world.options.encore_mode.value = True
+        print(f"CAUTION: {world.player_name} has the Custom Night Challenges Option enabled, but it requires Encore Mode, and Encore Mode has been disabled. Enabling to make sure that their Goal is accessible...")
+    # Check what Rank Checks is set to, and disable any Categories for Ranks above what the Option was set to.
+    if world.options.rank_checks.value == 0:
+        world.options.d_ranks.value = False
+        world.options.c_ranks.value = False
+        world.options.b_ranks.value = False
+        world.options.a_ranks.value = False
+        world.options.s_ranks.value = False
+    if world.options.rank_checks.value == 1:
+        world.options.c_ranks.value = False
+        world.options.b_ranks.value = False
+        world.options.a_ranks.value = False
+        world.options.s_ranks.value = False
+    if world.options.rank_checks.value == 2:
+        world.options.b_ranks.value = False
+        world.options.a_ranks.value = False
+        world.options.s_ranks.value = False
+    if world.options.rank_checks.value == 3:
+        world.options.a_ranks.value = False
+        world.options.s_ranks.value = False
+    if world.options.rank_checks.value == 4:
+        world.options.s_ranks.value = False
     pass
+    # If Encore Mode is disabled, disable S Ranks as Checks.
+    if world.options.encore_mode.value == False:
+        world.options.s_ranks.value = False
 
 # Called after regions and locations are created, in case you want to see or modify that information. Victory location is included.
 def after_create_regions(world: World, multiworld: MultiWorld, player: int):

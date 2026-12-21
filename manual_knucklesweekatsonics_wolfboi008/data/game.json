@@ -3,5 +3,6 @@
   "game": "KnucklesWeekatSonics",
   "creator": "WolfBoi008",
   "filler_item_name": "Rings",
-  "starting_items": []
+  "starting_items": [],
+  "death_link": true
 }

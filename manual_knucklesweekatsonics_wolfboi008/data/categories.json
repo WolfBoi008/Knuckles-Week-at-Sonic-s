@@ -1,6 +1,32 @@
 {
     "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+    "Encore Mode": {
+        "yaml_option": ["encore_mode"]
+    },
     "Jumpscaresanity": {
         "yaml_option": ["jumpscaresanity"]
+    },
+    "Custom Night Challenges": {
+        "yaml_option": ["custom_night_challenges"]
+    },
+    "D Ranks": {
+        "yaml_option": ["d_ranks"],
+        "hidden": true
+    },
+    "C Ranks": {
+        "yaml_option": ["c_ranks"],
+        "hidden": true
+    },
+    "B Ranks": {
+        "yaml_option": ["b_ranks"],
+        "hidden": true
+    },
+    "A Ranks": {
+        "yaml_option": ["a_ranks"],
+        "hidden": true
+    },
+    "S Ranks": {
+        "yaml_option": ["s_ranks"],
+        "hidden": true
     }
 }

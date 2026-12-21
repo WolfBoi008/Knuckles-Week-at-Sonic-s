@@ -85,9 +85,34 @@
       "count": 1,
       "name": "Encore Mode Unlock",
       "category": [
-        "Game Modes"
+        "Game Modes",
+        "Encore Mode"
       ],
       "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Block",
+      "category": [
+        "Abilities"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Apple",
+      "category": [
+        "Filler Items"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Bootleg Metal Sonic Plush",
+      "category": [
+        "Filler Items"
+      ],
+      "filler": true
     }
   ]
 }

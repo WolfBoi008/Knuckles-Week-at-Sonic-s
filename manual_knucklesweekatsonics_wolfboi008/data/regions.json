@@ -4,6 +4,10 @@
     "connects_to": [],
     "requires": []
   },
+  "Encore Mode": {
+    "connects_to": [],
+    "requires": "|Encore Mode Unlock|"
+  },
   "Pay Day Rush": {
     "connects_to": [],
     "requires": []
