@@ -1,0 +1,93 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": 1,
+      "name": "Sonic",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mario",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Yoshi",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Tails",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "'15 Golden Sonic",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mighty",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Blaze",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Toad",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Daisy",
+      "category": [
+        "Clones"
+      ],
+      "progression": true
+    },
+    {
+      "count": "5",
+      "name": "Progressive Night",
+      "category": [
+        "Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Encore Mode Unlock",
+      "category": [
+        "Game Modes"
+      ],
+      "progression": true
+    }
+  ]
+}

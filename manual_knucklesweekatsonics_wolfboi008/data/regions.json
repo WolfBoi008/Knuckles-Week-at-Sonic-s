@@ -1,0 +1,15 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Story Mode": {
+    "connects_to": [],
+    "requires": []
+  },
+  "Pay Day Rush": {
+    "connects_to": [],
+    "requires": []
+  },
+  "Custom Night": {
+    "connects_to": [],
+    "requires": []
+  }
+}

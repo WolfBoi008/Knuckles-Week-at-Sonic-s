@@ -1,0 +1,217 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "name": "Survive Monday",
+      "region": "Story Mode",
+      "category": [
+        "Nights"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Survive Tuesday",
+      "region": "Story Mode",
+      "category": [
+        "Nights"
+      ],
+      "requires": "|Progressive Night:1|"
+    },
+    {
+      "name": "Survive Wednesday",
+      "region": "Story Mode",
+      "category": [
+        "Nights"
+      ],
+      "requires": "|Progressive Night:2|"
+    },
+    {
+      "name": "Survive Thursday",
+      "region": "Story Mode",
+      "category": [
+        "Nights"
+      ],
+      "requires": "|Progressive Night:3|"
+    },
+    {
+      "name": "Survive Friday",
+      "region": "Story Mode",
+      "category": [
+        "Nights"
+      ],
+      "requires": "|Progressive Night:4|"
+    },
+    {
+      "name": "Survive Saturday",
+      "region": "Story Mode",
+      "category": [
+        "Nights"
+      ],
+      "requires": "|Progressive Night:5|"
+    },
+    {
+      "name": "Golden Showdown",
+      "region": "Story Mode",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Progressive Night:5|",
+      "victory": true
+    },
+    {
+      "name": "Golden Encore",
+      "region": "Story Mode",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Progressive Night:5| AND |Encore Mode Unlock|",
+      "victory": true
+    },
+    {
+      "name": "Survive a Night with Sonic Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": "|Progressive Night:2| OR |Sonic|"
+    },
+    {
+      "name": "Survive a Night with Mario Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Survive a Night with Yoshi Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Survive a Night with Tails Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": "|Progressive Night:1| OR |Tails|"
+    },
+    {
+      "name": "Survive a Night with '15 Golden Sonic Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": "|Progressive Night:3| OR |'15 Golden Sonic|"
+    },
+    {
+      "name": "Survive a Night with Mighty Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": "|Mighty|"
+    },
+    {
+      "name": "Survive a Night with Blaze Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": "|Blaze|"
+    },
+    {
+      "name": "Survive a Night with Toad Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": "|Toad|"
+    },
+    {
+      "name": "Survive a Night with Daisy Active",
+      "region": "Custom Night",
+      "category": [
+        "Clone-Specific"
+      ],
+      "requires": "|Daisy|"
+    },
+    {
+      "name": "Golden Hour",
+      "region": "Custom Night",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|@Clones:9|",
+      "victory": true
+    },
+    {
+      "name": "Super Sonic Showdown",
+      "region": "Custom Night",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|@Clones:9| AND |Encore Mode Unlock|",
+      "victory": true
+    },
+    {
+      "name": "Sonic Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Progressive Night:2| OR |Sonic|"
+    },
+    {
+      "name": "Mario Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Yoshi Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Tails Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Progressive Night:1| OR |Tails|"
+    },
+    {
+      "name": "'15 Golden Sonic Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Progressive Night:3| OR |'15 Golden Sonic|"
+    },
+    {
+      "name": "Blaze Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Blaze|"
+    },
+    {
+      "name": "Daisy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Daisy|"
+    }
+  ]
+}
