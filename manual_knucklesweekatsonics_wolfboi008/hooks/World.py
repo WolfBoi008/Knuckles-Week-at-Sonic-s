@@ -47,16 +47,16 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
-    # If Goal is set to Golden Encore, force Encore Mode to be enabled.
+    # If Goal is set to Golden Encore and Encore Mode is disabled, force Encore Mode to be enabled.
     if world.options.goal.value == 1 and world.options.encore_mode.value == False:
         world.options.encore_mode.value = True
         print(f"CAUTION: {world.player_name}'s Goal requires Encore Mode, but Encore Mode has been disabled. Enabling to make sure that their Goal is accessible...")
-    # If Goal is set to Super Sonic Showdown, force Encore Mode to be enabled.
+    # If Goal is set to Super Sonic Showdown and Encore Mode is disabled, force Encore Mode to be enabled.
     if world.options.goal.value == 3 and world.options.encore_mode.value == False:
         world.options.encore_mode.value = True
         print(f"CAUTION: {world.player_name}'s Goal requires Encore Mode, but Encore Mode has been disabled. Enabling to make sure that their Goal is accessible...")
-    # If Custom Night Challenges are enabled, force Encore Mode to be enabled.
-    if world.options.custom_night_challenges.value == True:
+    # If Custom Night Challenges are enabled and Encore Mode is disabled, force Encore Mode to be enabled.
+    if world.options.custom_night_challenges.value == True and world.options.encore_mode.value == False:
         world.options.encore_mode.value = True
         print(f"CAUTION: {world.player_name} has the Custom Night Challenges Option enabled, but it requires Encore Mode, and Encore Mode has been disabled. Enabling to make sure that their Goal is accessible...")
     # Check what Rank Checks is set to, and disable any Categories for Ranks above what the Option was set to.
